@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>[초안 v8] OWM 명동 × 피더린 A3 POP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Pre;src:url(../assets/pretendard.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ebe9e5;font-family:Pre,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#1b1a18;-webkit-text-size-adjust:100%}
+.wrap{max-width:520px;margin:0 auto;padding:18px 14px 60px}
+h1.pg{font-size:20px;line-height:1.35}
+.lead{font-size:14.5px;line-height:1.65;margin-top:8px;color:#4a453f}
+.box{background:#fff;border-radius:12px;padding:14px 16px;margin-top:16px;font-size:14px;line-height:1.7}
+.box b.h{display:block;font-size:15.5px;margin-bottom:6px}
+.warn{background:#fff4e5;border:1px solid #f0c27a}
+.refs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:8px 0 10px}
+.refs figure{margin:0;text-align:center;font-size:11.5px;line-height:1.3;color:#555}
+.refs img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;display:block;margin-bottom:4px;background:#eee}
+.refs b{display:block;color:#1b1a18}
+.reflist{font-size:13.5px;line-height:1.65}
+.reflist li{margin-left:18px;margin-top:3px}
+.opt{margin-top:32px}
+.opt h2{font-size:18px}
+.opt h2 small{display:block;font-size:13px;font-weight:500;color:#6b655e;margin-top:2px}
+.rec{display:inline-block;background:#1b1a18;color:#fff;font-size:12px;padding:2px 8px;border-radius:10px;margin-left:6px;vertical-align:2px}
+.d{font-size:14px;line-height:1.65;margin-top:10px;color:#3d3833}
+.zoom{font-size:12.5px;color:#7a7168;margin-top:6px}
+.old{display:block;margin-top:24px;font-size:14px;color:#3d56c4}
+
+.a3{width:100%;aspect-ratio:297/420;container-type:inline-size;position:relative;overflow:hidden;margin-top:12px;box-shadow:0 6px 22px #0002}
+.ja{font-family:"Yu Gothic Medium","Hiragino Sans","Yu Gothic",Pre,sans-serif;font-weight:500}
+.zh{font-family:"PingFang SC","Microsoft YaHei",Pre,sans-serif}
+.lang span{display:block}
+.ph{border:.4cqw dashed currentColor;display:flex;align-items:center;justify-content:center;font-size:2.2cqw;opacity:.7}
+.kr{border-radius:50%;overflow:hidden;background:#0b1838}
+.kr img,.photo img{width:100%;height:100%;object-fit:cover;object-position:45% 55%;display:block}
+.bagc{display:block;width:100%;height:auto}
+:root{--pb:#1f3fbf;--pbd:#14267a}
+
+/* ---------- R1 : FREE GIFT (조선미녀 + 올영 라이트박스) ---------- */
+.R1{background:#f6f1ea;color:#1f1b17}
+.R1 .top{text-align:center;padding-top:6.5cqw}
+.R1 .k{font-size:2.3cqw;font-weight:700;letter-spacing:.06em;color:var(--pb)}
+.R1 .ttl{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:15.5cqw;line-height:1;margin-top:2cqw;letter-spacing:.02em}
+.R1 .s{font-size:3.4cqw;font-weight:700;margin-top:2cqw}
+.R1 .s2{font-size:2.3cqw;color:#6d645b;margin-top:.8cqw}
+.R1 .stage{position:absolute;left:0;right:0;top:41cqw;height:52cqw}
+.R1 .stage .bagw{position:absolute;right:10cqw;top:0;width:47cqw}
+.R1 .stage .kr{position:absolute;left:11cqw;top:20cqw;width:29cqw;aspect-ratio:1;border:1.2cqw solid #fff;box-shadow:0 1cqw 3cqw #0002}
+.R1 .tags{position:absolute;left:8cqw;right:8cqw;top:97cqw;display:flex;gap:3cqw}
+.R1 .t{flex:1;border-top:.35cqw solid #1f1b17;padding-top:1.8cqw}
+.R1 .t .n{font-size:2.1cqw;font-weight:800;color:var(--pb)}
+.R1 .t .c{font-size:3cqw;font-weight:800;margin-top:.5cqw}
+.R1 .t h4{font-size:4.4cqw;font-weight:900;margin-top:.3cqw;line-height:1.15}
+.R1 .t .lang{font-size:1.85cqw;color:#6d645b;margin-top:1cqw;line-height:1.45}
+.R1 .icons{position:absolute;left:8cqw;right:8cqw;bottom:5cqw;display:flex;justify-content:space-between;align-items:center;border-top:.2cqw solid #cfc6ba;padding-top:2.4cqw}
+.R1 .ic{text-align:center;font-size:2cqw;color:#4d463f;line-height:1.35}
+.R1 .ic b{display:block;font-size:2.8cqw;color:#1f1b17}
+.R1 .qr{width:10cqw;height:10cqw;color:#1f1b17}
+
+/* ---------- R2 : BUY + FOLLOW (롬앤 + 올영 참여혜택) ---------- */
+.R2{background:#eef2ff;color:var(--pbd)}
+.R2 .top{padding:6cqw 7cqw 0;display:flex;justify-content:space-between;align-items:flex-start}
+.R2 .top img{height:4.2cqw}
+.R2 .top span{font-size:2.3cqw;font-weight:800;text-align:right;line-height:1.35}
+.R2 .ttl{margin:3.4cqw 7cqw 0;font-size:14.5cqw;font-weight:900;line-height:.92;letter-spacing:-.03em;color:var(--pb)}
+.R2 .dt{display:inline-block;margin:2.6cqw 7cqw 0;background:var(--pbd);color:#fff;font-weight:800;font-size:3.4cqw;padding:1cqw 3cqw;border-radius:5cqw}
+.R2 .card{position:absolute;left:7cqw;right:7cqw;background:#fff;border-radius:2.4cqw;display:flex;align-items:center;gap:3.4cqw;padding:3cqw 3.4cqw;box-shadow:0 .8cqw 2.4cqw #14267a1a}
+.R2 .c1{top:53cqw}.R2 .c2{top:89.5cqw}
+.R2 .plus{position:absolute;left:50%;top:85.5cqw;transform:translate(-50%,-50%);width:9cqw;height:9cqw;border-radius:50%;background:var(--pb);color:#fff;font-size:6.4cqw;font-weight:900;display:flex;align-items:center;justify-content:center;z-index:2;border:1cqw solid #eef2ff}
+.R2 .card .vis{width:24cqw;flex:none;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.R2 .card .kr{width:100%;aspect-ratio:1}
+.R2 .verb{font-size:2.6cqw;font-weight:900;color:var(--pb);letter-spacing:.04em}
+.R2 .cond{font-size:5cqw;font-weight:900;line-height:1.1;margin-top:.4cqw}
+.R2 .get{font-size:3.4cqw;font-weight:800;margin-top:1.2cqw;color:#1b1a18}
+.R2 .lang{font-size:1.85cqw;color:#5b648a;margin-top:1cqw;line-height:1.45}
+.R2 .badge{position:absolute;right:2.6cqw;top:-2.6cqw;background:#ff5a3c;color:#fff;font-size:2cqw;font-weight:800;padding:.8cqw 1.8cqw;border-radius:4cqw}
+.R2 .ft{position:absolute;left:7cqw;right:7cqw;bottom:5cqw;display:flex;justify-content:space-between;align-items:flex-end;font-size:2.2cqw;color:#5b648a}
+.R2 .ft b{color:var(--pbd);font-size:2.6cqw}
+.R2 .qr{width:10cqw;height:10cqw;color:var(--pbd)}
+
+/* ---------- R3 : 가방이 주인공 (랑콤 토트) ---------- */
+.R3{background:#f2f0ec;color:#1b1a18}
+.R3 .big{position:absolute;left:-1cqw;right:-1cqw;top:13cqw;text-align:center;font-weight:900;font-size:33cqw;line-height:.82;letter-spacing:-.04em;color:var(--pb)}
+.R3 .top{position:absolute;left:7cqw;right:7cqw;top:5.5cqw;display:flex;justify-content:space-between;font-size:2.3cqw;font-weight:800}
+.R3 .top span:last-child{color:var(--pb)}
+.R3 .bagw{position:absolute;left:50%;top:28cqw;width:60cqw;transform:translateX(-50%) rotate(-4deg);filter:drop-shadow(0 2cqw 3cqw #0003)}
+.R3 .kr{position:absolute;right:6cqw;top:64cqw;width:25cqw;aspect-ratio:1;border:1cqw solid #fff;box-shadow:0 1cqw 3cqw #0003}
+.R3 .krl{position:absolute;right:6cqw;top:90.5cqw;width:25cqw;text-align:center;font-size:2.4cqw;font-weight:800;color:var(--pb)}
+.R3 .info{position:absolute;left:7cqw;right:7cqw;top:99cqw;display:flex;gap:4cqw}
+.R3 .i{flex:1}
+.R3 .i .c{font-size:2.7cqw;font-weight:700;color:#5d5850}
+.R3 .i h4{font-size:4.6cqw;font-weight:900;margin-top:.3cqw;line-height:1.15}
+.R3 .i .lang{font-size:1.85cqw;color:#6d675f;margin-top:1cqw;line-height:1.45}
+.R3 .bar{position:absolute;left:0;right:0;bottom:0;background:var(--pb);color:#fff;padding:2.8cqw 7cqw;display:flex;justify-content:space-between;align-items:center;font-size:2.6cqw;font-weight:800}
+.R3 .bar .qr{width:9cqw;height:9cqw;color:#fff}
+
+.R3 .big3d{position:absolute;left:8.5cqw;width:83cqw;top:12.8cqw;display:block}
+.R3 .qri{width:11.5cqw;height:auto;display:block;border-radius:1.2cqw}
+.lab{font-size:15px;font-weight:800;margin-top:26px}
+.lab small{display:block;font-size:13px;font-weight:500;color:#6b655e;margin-top:2px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.fr figure{margin:0}.fr img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block;background:#eee}.fr figcaption{font-size:12.5px;line-height:1.45;margin-top:4px;color:#4a453f}.fr b{display:block;color:#1b1a18;font-size:13.5px}
+
+.R3 .fb{position:absolute;left:10.5cqw;width:80.6cqw;top:12.3cqw;display:block}
+.R3 .kr2{position:absolute;right:7cqw;top:57cqw;width:26cqw;transform:rotate(7deg);filter:drop-shadow(0 1.4cqw 1.6cqw #0003)}
+.R3 .krl{top:92cqw}
+.lab{font-size:15px;font-weight:800;margin-top:26px}
+
+.R3 .bagw{top:33cqw;width:64cqw}
+.R3 .kr2{top:66cqw}
+.lab{font-size:16px;font-weight:800;margin-top:30px}.lab small{display:block;font-size:13px;font-weight:500;color:#6b655e;margin-top:3px;line-height:1.5}
+/* 1: 설명 내림 + 얇은 띠 + 작은 QR */
+.R3 .i1{top:110.5cqw}
+.R3:has(.i1) .bagw{top:30.5cqw}
+.R3:has(.i1) .kr2{top:63cqw}
+.b1{position:absolute;left:0;right:0;bottom:0;height:9.5cqw;background:var(--pb);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7cqw}
+.b1 b{font-size:2.7cqw;font-weight:900;display:block}.b1 small{display:block;font-size:1.7cqw;opacity:.85;margin-top:.4cqw}
+.q1{background:#fff;border-radius:1cqw;padding:.7cqw;line-height:0}.q1 img{width:6.6cqw}
+/* 2: 띠 없음, 설명 맨 아래 + 오른쪽 작은 QR 칸 */
+.R3 .i2{top:115.5cqw;right:7cqw;gap:2.6cqw}
+.R3 .i2 .lang{font-size:1.72cqw}
+.R3 .i2 .i{flex:1}
+.q2{flex:0 0 13cqw!important;text-align:center;border-top:.3cqw solid #1b1a18;padding-top:1.6cqw}
+.q2 img{width:8.5cqw;display:block;margin:0 auto;background:#fff;padding:.6cqw;border-radius:.8cqw}
+.q2 p{font-size:2cqw;font-weight:800;color:#14267a;margin-top:.5cqw}.q2 small{display:block;white-space:nowrap;font-size:1.3cqw;color:#6d675f;margin-top:.5cqw;line-height:1.4}
+.R3 .i2 .i:not(.q2){border-top:.3cqw solid #1b1a18;padding-top:1.6cqw}
+.e2{position:absolute;left:0;right:0;bottom:0;height:1.6cqw;background:var(--pb)}
+/* 3: 설명이 파란 패널 안으로 */
+.p3{position:absolute;left:0;right:0;bottom:0;height:29.5cqw;background:var(--pb)}
+.R3 .i3{top:114.8cqw;right:18cqw;color:#fff}
+.R3 .i3 .c{color:#c9d3ff}.R3 .i3 .lang{color:#dfe5ff}
+.s3{position:absolute;left:7cqw;right:7cqw;bottom:2.6cqw;font-size:1.7cqw;color:#fff;opacity:.85;border-top:.2cqw solid #ffffff55;padding-top:1.4cqw}
+.q3{position:absolute;right:7cqw;top:3.2cqw;background:#fff;border-radius:1cqw;padding:.7cqw;line-height:0}.q3 img{width:7.6cqw}
+
+.R3 .top{align-items:center}
+.R3 .lg{display:flex;align-items:center;gap:1.6cqw}
+.R3 .lg .lo{height:5cqw;width:auto;display:block}
+.R3 .lg .lp{height:2.5cqw;width:auto;display:block}
+.R3 .lg i{font-style:normal;font-size:2.4cqw;font-weight:500;color:#6d675f}
+
+.tw{font-family:"PingFang TC","Microsoft JhengHei",Pre,sans-serif}
+@font-face{font-family:JP;font-weight:700;src:url(../assets/NotoSansJP-Bold-sub.ttf)}
+@font-face{font-family:JP;font-weight:900;src:url(../assets/NotoSansJP-Black-sub.ttf)}
+.jah .c,.jah h4{font-family:JP,sans-serif;font-feature-settings:"palt"}
+.jah h4{font-weight:900;line-height:1.2}
+.R3 .i .c{white-space:nowrap}
+.R3 .i .lang.one{font-size:1.85cqw}
+.R3 .i2{top:113.5cqw}
+.R3 .i h4{white-space:nowrap}
+.R3 .i2 .i{min-width:0}
+.R3 .i .lang.one span{white-space:nowrap}
+</style></head><body><div class="wrap">
+<h1 class="pg">[초안] 외국어 2버전 · 영어/간체 · 일어/번체</h1>
+<p class="lead">위쪽(로고·FREE·가방·키링·날짜)은 한국어판 그대로, 아래 설명만 바꿈.</p>
+<h2 class="pg" style="font-size:17px;margin:26px 0 8px">영어 + 중국어 간체</h2>
+<div class="a3 R3">
+  <div class="top"><span class="lg"><img class="lo" src="../assets/owm-logo-dark.png" alt="O.W.M"><i>×</i><img class="lp" src="../assets/logo-navy-noR.png" alt="PYDERIN"></span><span>12.23 – 12.31</span></div>
+  <img class="fb" src="../assets/free-balloon.png" alt="FREE">
+  <div class="bagw"><img class="bagc" src="../assets/bag-cutout.png" alt="블루 타포린백"></div>
+  <img class="kr2" src="../assets/keyring-blue.png" alt="립밤 키링">
+  <div class="info i2">
+    <div class="i"><p class="c" style="font-size:2.4cqw">Write a PYDERIN review</p><h4 style="font-size:4.6cqw">Blue<br>Tarp Bag</h4>
+      <div class="lang one"><span class="zh">撰写PYDERIN评价 赠蓝色防水布袋</span></div></div>
+    <div class="i"><p class="c" style="font-size:2.4cqw">Spend ₩50,000+ on PYDERIN</p><h4 style="font-size:4.6cqw">New Lip Balm<br>Keyring</h4>
+      <div class="lang one"><span class="zh">购买PYDERIN满5万韩元 赠润唇膏钥匙扣</span></div></div>
+    <div class="q2"><img src="../assets/pyderin-qr-navy.png" alt="PYDERIN Instagram QR"><p>@pyderin</p><small>While supplies last<br><span class="zh">送完即止</span></small></div>
+  </div>
+  <div class="e2"></div>
+</div>
+
+<h2 class="pg" style="font-size:17px;margin:26px 0 8px">일본어 + 중국어 번체</h2>
+<div class="a3 R3">
+  <div class="top"><span class="lg"><img class="lo" src="../assets/owm-logo-dark.png" alt="O.W.M"><i>×</i><img class="lp" src="../assets/logo-navy-noR.png" alt="PYDERIN"></span><span>12.23 – 12.31</span></div>
+  <img class="fb" src="../assets/free-balloon.png" alt="FREE">
+  <div class="bagw"><img class="bagc" src="../assets/bag-cutout.png" alt="블루 타포린백"></div>
+  <img class="kr2" src="../assets/keyring-blue.png" alt="립밤 키링">
+  <div class="info i2">
+    <div class="i jah"><p class="c" style="font-size:2.45cqw">PYDERINレビュー投稿で</p><h4 style="font-size:4.5cqw">ブルー<br>ターポリンバッグ</h4>
+      <div class="lang one"><span class="tw">撰寫PYDERIN評價 贈藍色防水布袋</span></div></div>
+    <div class="i jah"><p class="c" style="font-size:2.45cqw">PYDERIN 5万ウォン以上購入で</p><h4 style="font-size:4.5cqw">新作リップバーム<br>キーリング</h4>
+      <div class="lang one"><span class="tw">購買PYDERIN滿5萬韓元 贈護唇膏鑰匙圈</span></div></div>
+    <div class="q2"><img src="../assets/pyderin-qr-navy.png" alt="PYDERIN Instagram QR"><p>@pyderin</p><small><span class="ja">なくなり次第終了</span><br><span class="tw">送完為止</span></small></div>
+  </div>
+  <div class="e2"></div>
+</div>
+
+<div class="links" style="margin-top:22px;font-size:14px;line-height:2"><a href="../">← 한국어판 v8</a></div>
+</div></body></html>
