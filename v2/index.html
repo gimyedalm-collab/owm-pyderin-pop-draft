@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>[초안] OWM 명동 × 피더린 A3 POP 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Pre;src:url(../assets/pretendard.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e9e6e1;font-family:Pre,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#1d1a17;-webkit-text-size-adjust:100%}
+.wrap{max-width:520px;margin:0 auto;padding:18px 14px 60px}
+.intro h1{font-size:20px;line-height:1.35}
+.intro p{font-size:14.5px;line-height:1.65;margin-top:8px;color:#4a443e}
+.obs{background:#fff;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:14px;line-height:1.7}
+.obs b{display:block;font-size:15px;margin-bottom:4px}
+.opt{margin-top:30px}
+.opt h2{font-size:18px}
+.opt h2 small{display:block;font-size:13px;font-weight:500;color:#6b635b;margin-top:2px}
+.opt .d{font-size:14px;line-height:1.65;margin-top:10px;color:#3d3833}
+.rec{display:inline-block;background:#1d1a17;color:#fff;font-size:12px;padding:2px 8px;border-radius:10px;margin-left:6px;vertical-align:2px}
+.check{background:#fff;border-radius:12px;padding:14px 16px;margin-top:30px;font-size:14px;line-height:1.75}
+.check b{font-size:15px}
+.zoom{font-size:12.5px;color:#7a7168;margin-top:6px}
+
+/* A3 297x420 */
+.a3{width:100%;aspect-ratio:297/420;container-type:inline-size;position:relative;overflow:hidden;margin-top:12px;box-shadow:0 6px 22px #0002}
+.ja{font-family:"Hiragino Sans","Yu Gothic",Pre,sans-serif}
+.zh{font-family:"PingFang SC","Microsoft YaHei",Pre,sans-serif}
+.lang span{display:block}
+.ph{border:.4cqw dashed currentColor;display:flex;align-items:center;justify-content:center;font-size:2.2cqw;opacity:.75}
+/* 타포린백 앞면: NAS 도안(파랑 바탕 + 흰 사각 테두리 + PYDERIN) 평면 표현 */
+.bag{position:relative;aspect-ratio:1;background:#23307f;border-radius:.6cqw;display:flex;align-items:center;justify-content:center;margin:5cqw auto 0}
+.bag::before,.bag::after{content:"";position:absolute;top:-5cqw;width:18%;height:8cqw;border:1.3cqw solid #23307f;border-bottom:0;border-radius:4cqw 4cqw 0 0}
+.bag::before{left:22%}.bag::after{right:22%}
+.bag i{width:84%;aspect-ratio:1.4;border:1.1cqw solid #fff;display:flex;align-items:center;justify-content:center}
+.bag img{width:74%}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:45% 55%;display:block}
+
+/* ---------- G : OWM 공식 테라코타 ---------- */
+.G{background:#b8532e;color:#fff}
+.G .top{text-align:center;padding-top:7cqw}
+.G .date{font-size:5.4cqw;font-weight:800;letter-spacing:.02em}
+.G h3.t{font-size:8.6cqw;font-weight:900;line-height:1.05;margin-top:1.4cqw;letter-spacing:-.01em}
+.G .sub{font-size:3.3cqw;font-weight:600;margin-top:1.6cqw;opacity:.95}
+.G .win{position:absolute;left:8cqw;right:8cqw;top:46cqw;bottom:21cqw;background:#f6efe5;border-radius:42cqw 42cqw 1.6cqw 1.6cqw;outline:1cqw solid #6cc7b9;outline-offset:1.2cqw;color:#3a2318;padding:11cqw 5cqw 0;display:flex;gap:4cqw}
+.G .g{flex:1;text-align:center}
+.G .g .pic{aspect-ratio:1;border-radius:50%;overflow:hidden}
+.G .g .bag{width:80%}
+.G .c{font-size:2.7cqw;font-weight:700;color:#b8532e;margin-top:2.6cqw}
+.G .g h4{font-size:4.6cqw;font-weight:900;line-height:1.15;margin-top:.5cqw}
+.G .lang{font-size:1.85cqw;line-height:1.45;color:#6d5446;margin-top:1.2cqw}
+.G .ft{position:absolute;left:8cqw;right:8cqw;bottom:5.5cqw;display:flex;justify-content:space-between;align-items:center}
+.G .ft .l{font-size:2.3cqw;line-height:1.5}
+.G .ft .l b{font-size:2.9cqw;letter-spacing:.08em}
+.G .ft .qr{width:11cqw;height:11cqw;color:#fff}
+
+/* ---------- H : 크림 카드 (북촌 크리스마스 빌리지 결) ---------- */
+.H{background:#ede3d3}
+.H .card{position:absolute;inset:4cqw;background:#fcf8f1;border:.35cqw solid #b4262c;color:#3a2318}
+.H .card::after{content:"";position:absolute;inset:1.4cqw;border:.2cqw solid #b4262c66;pointer-events:none}
+.H .top{text-align:center;padding-top:7cqw}
+.H .k{font-size:2.3cqw;font-weight:700;letter-spacing:.1em;color:#b4262c}
+.H .script{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;color:#b4262c;font-size:12cqw;line-height:1;margin-top:2.4cqw}
+.H .sub{font-size:3.6cqw;font-weight:800;margin-top:2.2cqw}
+.H .dt{display:inline-block;margin-top:2.4cqw;background:#b4262c;color:#fff;font-size:3.3cqw;font-weight:800;padding:.9cqw 3.2cqw;border-radius:5cqw}
+.H .gifts{display:flex;gap:4cqw;margin:5cqw 6cqw 0}
+.H .g{flex:1;text-align:center}
+.H .g .pic{aspect-ratio:1.05;border-radius:1.4cqw;overflow:hidden}
+.H .g .bag{width:70%}
+.H .c{font-size:2.7cqw;font-weight:700;color:#b4262c;margin-top:2.4cqw}
+.H .g h4{font-size:4.6cqw;font-weight:900;line-height:1.15;margin-top:.4cqw}
+.H .lang{font-size:1.85cqw;line-height:1.45;color:#76655a;margin-top:1.1cqw}
+.H .ft{position:absolute;left:6cqw;right:6cqw;bottom:5cqw;display:flex;justify-content:space-between;align-items:flex-end;font-size:2.2cqw;color:#76655a}
+.H .ft img{height:3.4cqw;display:block;margin-bottom:1cqw}
+.H .ft .qr{width:10cqw;height:10cqw;color:#b4262c}
+
+/* ---------- I : 북촌 매장 안내 매거진형 ---------- */
+.I{background:#fff;color:#111}
+.I .hd{display:flex;justify-content:space-between;margin:6cqw 6cqw 0;padding-top:1.6cqw;border-top:.4cqw solid #111;font-size:2cqw;font-weight:700;letter-spacing:.06em}
+.I .hd span:last-child{color:#d6372b}
+.I h3.t{margin:4.6cqw 6cqw 0;font-size:10cqw;font-weight:900;line-height:.98;letter-spacing:-.02em}
+.I .sub{margin:2cqw 6cqw 0;font-size:3.4cqw;font-weight:700}
+.I .sub2{margin:.8cqw 6cqw 0;font-size:2.3cqw;color:#555;line-height:1.5}
+.I .grid{display:flex;gap:4cqw;margin:4.6cqw 6cqw 0}
+.I .g{flex:1;border-top:.25cqw solid #111;padding-top:2cqw}
+.I .n{font-size:2.2cqw;font-weight:800;color:#d6372b}
+.I .g .pic{aspect-ratio:1.25;overflow:hidden;margin-top:1.4cqw;background:#0b1838}
+.I .g .bagbox{aspect-ratio:1.25;margin-top:1.4cqw;background:#f2f2f2;display:flex;align-items:center;justify-content:center}
+.I .g .bag{width:42%;margin:4cqw 0 0}
+.I .c{font-size:2.6cqw;font-weight:700;margin-top:2cqw}
+.I .g h4{font-size:4.6cqw;font-weight:900;line-height:1.15;margin-top:.3cqw}
+.I table{width:100%;border-collapse:collapse;margin-top:1.6cqw;font-size:1.85cqw;line-height:1.35}
+.I td{border-top:.15cqw solid #ddd;padding:.7cqw 0;vertical-align:top}
+.I td:first-child{width:7cqw;color:#999;font-weight:700}
+.I .bar{position:absolute;left:0;right:0;bottom:0;background:#d6372b;color:#fff;padding:2.6cqw 6cqw;display:flex;justify-content:space-between;align-items:center;font-size:2.4cqw;font-weight:700}
+.I .bar .qr{width:9cqw;height:9cqw;color:#fff}
+</style>
+</head>
+<body><div class="wrap">
+
+<div class="intro">
+<h1>[초안] OWM 명동 × 피더린<br>A3 POP 시안 3안</h1>
+<p>12.23(수)~12.31(목) · ① 피더린 5만 원 이상 구매 → 신제품 립밤 키링 ② 피더린 SNS 팔로우 → 블루 타포린백 · 한·영·중·일</p>
+</div>
+
+<div class="obs"><b>옵티마 쪽 인스타에서 본 것 (12/16)</b>
+· <b style="display:inline;font-size:14px">OWM 본사</b> @owm.pharm.official: 테라코타·진갈색·크림, 민트 띠 포인트. 큰 굵은 고딕 + 작은 영문 줄. 오픈 공지는 테라코타 바탕 + 가운데 창 → <b style="display:inline;font-size:14px">G안</b><br>
+· <b style="display:inline;font-size:14px">북촌</b> @bwm_bukchon: 크리스마스 빌리지 카드(크림 + 빨간 필기체, 참여 브랜드에 PYDERIN 있음) → <b style="display:inline;font-size:14px">H안</b> / 매장 안내는 흰 바탕 잡지형 + 빨간 띠 → <b style="display:inline;font-size:14px">I안</b><br>
+· 명동 3곳 = Flagship · Central · 명동점 (OWM 링크트리 기준)<br>
+· 북촌·명동 영상 모두 피더린 파란 마스크가 자주 나옴
+</div>
+
+<!-- G -->
+<section class="opt">
+<h2>G안 · OWM 공식 테라코타 <span class="rec">추천</span><small>오픈 공지 게시물 틀 + 민트 아치 창</small></h2>
+<div class="a3 G">
+  <div class="top">
+    <p class="date">2026.12.23 — 12.31</p>
+    <h3 class="t">PYDERIN<br>HOLIDAY GIFT</h3>
+    <p class="sub">피더린 연말 선물 이벤트</p>
+  </div>
+  <div class="win">
+    <div class="g">
+      <div class="pic"><img src="../assets/keyring.jpg" alt="립밤 키링"></div>
+      <p class="c">피더린 5만 원 이상 구매</p>
+      <h4>신제품<br>립밤 키링</h4>
+      <div class="lang"><span>Spend ₩50,000+ · Lip balm keyring</span><span class="zh">满5万韩元 赠润唇膏钥匙扣</span><span class="ja">5万ウォン以上でリップバームキーリング</span></div>
+    </div>
+    <div class="g">
+      <div class="bag"><i><img src="../assets/logo-white.png" alt=""></i></div>
+      <p class="c">피더린 SNS 팔로우</p>
+      <h4>블루<br>타포린백</h4>
+      <div class="lang"><span>Follow PYDERIN · Blue tarpaulin bag</span><span class="zh">关注PYDERIN 赠蓝色防水布袋</span><span class="ja">フォローでブルーターポリンバッグ</span></div>
+    </div>
+  </div>
+  <div class="ft"><p class="l"><b>O.W.M MYEONGDONG</b><br>선착순 · 소진 시 종료 · @pyderin</p><div class="qr ph">QR</div></div>
+</div>
+<p class="zoom">두 손가락으로 벌려 확대해서 보세요.</p>
+<p class="d">OWM 본사 게시물과 같은 색·구성이라 매장 안에서 OWM 행사처럼 자연스럽게 보임. 테라코타 위에 파란 가방이 가장 잘 튀어서 선물이 눈에 먼저 들어옴. SNS 피드로 옮기기도 쉬움.</p>
+</section>
+
+<!-- H -->
+<section class="opt">
+<h2>H안 · 크림 카드<small>북촌 크리스마스 빌리지 카드 결 (크림 + 빨강 필기체)</small></h2>
+<div class="a3 H"><div class="card">
+  <div class="top">
+    <p class="k">O.W.M MYEONGDONG × PYDERIN</p>
+    <p class="script">Holiday Gift</p>
+    <p class="sub">피더린 연말 선물 이벤트</p>
+    <span class="dt">12.23(수) – 12.31(목)</span>
+  </div>
+  <div class="gifts">
+    <div class="g">
+      <div class="pic"><img src="../assets/keyring.jpg" alt="립밤 키링"></div>
+      <p class="c">피더린 5만 원 이상 구매</p>
+      <h4>신제품<br>립밤 키링</h4>
+      <div class="lang"><span>Spend ₩50,000+ · Lip balm keyring</span><span class="zh">满5万韩元 赠润唇膏钥匙扣</span><span class="ja">5万ウォン以上でリップバームキーリング</span></div>
+    </div>
+    <div class="g">
+      <div class="bag"><i><img src="../assets/logo-white.png" alt=""></i></div>
+      <p class="c">피더린 SNS 팔로우</p>
+      <h4>블루<br>타포린백</h4>
+      <div class="lang"><span>Follow PYDERIN · Blue tarpaulin bag</span><span class="zh">关注PYDERIN 赠蓝色防水布袋</span><span class="ja">フォローでブルーターポリンバッグ</span></div>
+    </div>
+  </div>
+  <div class="ft"><div><img src="../assets/logo-navy-noR.png" alt="PYDERIN">선착순 · 소진 시 종료 · @pyderin</div><div class="qr ph">QR</div></div>
+</div></div>
+<p class="d">지금 OWM이 돌리는 크리스마스 카드와 같은 결이라 연말 분위기가 가장 큼. 피더린이 이미 그 행사 참여 브랜드라 연결이 자연스러움. 약점: 12/25 이후(26~31일)엔 크리스마스 느낌이 조금 늦어 보일 수 있음.</p>
+</section>
+
+<!-- I -->
+<section class="opt">
+<h2>I안 · 매장 안내 잡지형<small>북촌 매장 안내 결 (흰 바탕 + 검정 + 빨간 띠)</small></h2>
+<div class="a3 I">
+  <div class="hd"><span>GIFT GUIDE | PYDERIN</span><span>O.W.M MYEONGDONG</span></div>
+  <h3 class="t">PYDERIN<br>HOLIDAY GIFT</h3>
+  <p class="sub">피더린 연말 선물 이벤트</p>
+  <p class="sub2">기간 중 피더린을 구매하거나 팔로우하면 선물을 드립니다.</p>
+  <div class="grid">
+    <div class="g">
+      <p class="n">01</p>
+      <div class="pic"><img src="../assets/keyring.jpg" alt="립밤 키링"></div>
+      <p class="c">피더린 5만 원 이상 구매</p>
+      <h4>신제품 립밤 키링</h4>
+      <table><tr><td>EN</td><td>Spend ₩50,000+ · Lip balm keyring</td></tr><tr><td>中文</td><td class="zh">满5万韩元 赠润唇膏钥匙扣</td></tr><tr><td>日本語</td><td class="ja">5万ウォン以上でリップバームキーリング</td></tr></table>
+    </div>
+    <div class="g">
+      <p class="n">02</p>
+      <div class="bagbox"><div class="bag"><i><img src="../assets/logo-white.png" alt=""></i></div></div>
+      <p class="c">피더린 SNS 팔로우</p>
+      <h4>블루 타포린백</h4>
+      <table><tr><td>EN</td><td>Follow PYDERIN · Blue tarpaulin bag</td></tr><tr><td>中文</td><td class="zh">关注PYDERIN 赠蓝色防水布袋</td></tr><tr><td>日本語</td><td class="ja">フォローでブルーターポリンバッグ</td></tr></table>
+    </div>
+  </div>
+  <div class="bar"><span>12.23 – 12.31 · 선착순 · @pyderin</span><div class="qr ph">QR</div></div>
+</div>
+<p class="d">4개 언어를 표처럼 정리해서 관광객이 읽기 가장 쉬움. 깔끔하고 약국다운 느낌. 약점: 연말 행사 분위기는 가장 약함.</p>
+</section>
+
+<div class="check">
+<b>알아둘 것</b><br>
+· 타포린백 그림 = NAS에 있는 실제 가방 도안(11/3 파랑 버전)을 평면으로 옮긴 것. AI 그림 아님. 색은 근사값이라 실물 보고 맞춤.<br>
+· 키링 사진은 지금 있는 사진(해상도 낮음). 인쇄 전 원본 필요.<br>
+· QR 자리·"선착순" 문구는 임시.<br><br>
+<b>정해 주실 것</b><br>
+1. G · H · I 중 하나<br>
+2. 팔로우할 계정 (@pyderin만? 일본·중국 계정도?)<br>
+3. 1,000개가 지점별인지 3곳 합산인지<br>
+4. OWM 로고 넣을지 (넣으면 파일 필요)<br>
+5. 4개 언어 한 장 vs 언어별 4장
+</div>
+
+</div></body>
+</html>
