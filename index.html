@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>[초안 v7] OWM 명동 × 피더린 A3 POP</title>
+<title>[초안 v8] OWM 명동 × 피더린 A3 POP</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -32,7 +32,7 @@ h1.pg{font-size:20px;line-height:1.35}
 .old{display:block;margin-top:24px;font-size:14px;color:#3d56c4}
 
 .a3{width:100%;aspect-ratio:297/420;container-type:inline-size;position:relative;overflow:hidden;margin-top:12px;box-shadow:0 6px 22px #0002}
-.ja{font-family:"Hiragino Sans","Yu Gothic",Pre,sans-serif}
+.ja{font-family:"Yu Gothic Medium","Hiragino Sans","Yu Gothic",Pre,sans-serif;font-weight:500}
 .zh{font-family:"PingFang SC","Microsoft YaHei",Pre,sans-serif}
 .lang span{display:block}
 .ph{border:.4cqw dashed currentColor;display:flex;align-items:center;justify-content:center;font-size:2.2cqw;opacity:.7}
@@ -109,43 +109,71 @@ h1.pg{font-size:20px;line-height:1.35}
 .R3 .kr2{position:absolute;right:7cqw;top:57cqw;width:26cqw;transform:rotate(7deg);filter:drop-shadow(0 1.4cqw 1.6cqw #0003)}
 .R3 .krl{top:92cqw}
 .lab{font-size:15px;font-weight:800;margin-top:26px}
+
+.R3 .bagw{top:33cqw;width:64cqw}
+.R3 .kr2{top:66cqw}
+.lab{font-size:16px;font-weight:800;margin-top:30px}.lab small{display:block;font-size:13px;font-weight:500;color:#6b655e;margin-top:3px;line-height:1.5}
+/* 1: 설명 내림 + 얇은 띠 + 작은 QR */
+.R3 .i1{top:110.5cqw}
+.R3:has(.i1) .bagw{top:30.5cqw}
+.R3:has(.i1) .kr2{top:63cqw}
+.b1{position:absolute;left:0;right:0;bottom:0;height:9.5cqw;background:var(--pb);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7cqw}
+.b1 b{font-size:2.7cqw;font-weight:900;display:block}.b1 small{display:block;font-size:1.7cqw;opacity:.85;margin-top:.4cqw}
+.q1{background:#fff;border-radius:1cqw;padding:.7cqw;line-height:0}.q1 img{width:6.6cqw}
+/* 2: 띠 없음, 설명 맨 아래 + 오른쪽 작은 QR 칸 */
+.R3 .i2{top:115.5cqw;right:7cqw;gap:2.6cqw}
+.R3 .i2 .lang{font-size:1.72cqw}
+.R3 .i2 .i{flex:1}
+.q2{flex:0 0 13cqw!important;text-align:center;border-top:.3cqw solid #1b1a18;padding-top:1.6cqw}
+.q2 img{width:8.5cqw;display:block;margin:0 auto;background:#fff;padding:.6cqw;border-radius:.8cqw}
+.q2 p{font-size:2cqw;font-weight:800;color:#14267a;margin-top:.5cqw}.q2 small{display:block;white-space:nowrap;font-size:1.3cqw;color:#6d675f;margin-top:.5cqw;line-height:1.4}
+.R3 .i2 .i:not(.q2){border-top:.3cqw solid #1b1a18;padding-top:1.6cqw}
+.e2{position:absolute;left:0;right:0;bottom:0;height:1.6cqw;background:var(--pb)}
+/* 3: 설명이 파란 패널 안으로 */
+.p3{position:absolute;left:0;right:0;bottom:0;height:29.5cqw;background:var(--pb)}
+.R3 .i3{top:114.8cqw;right:18cqw;color:#fff}
+.R3 .i3 .c{color:#c9d3ff}.R3 .i3 .lang{color:#dfe5ff}
+.s3{position:absolute;left:7cqw;right:7cqw;bottom:2.6cqw;font-size:1.7cqw;color:#fff;opacity:.85;border-top:.2cqw solid #ffffff55;padding-top:1.4cqw}
+.q3{position:absolute;right:7cqw;top:3.2cqw;background:#fff;border-radius:1cqw;padding:.7cqw;line-height:0}.q3 img{width:7.6cqw}
+
+.R3 .top{align-items:center}
+.R3 .lg{display:flex;align-items:center;gap:1.6cqw}
+.R3 .lg .lo{height:5cqw;width:auto;display:block}
+.R3 .lg .lp{height:2.5cqw;width:auto;display:block}
+.R3 .lg i{font-style:normal;font-size:2.4cqw;font-weight:500;color:#6d675f}
 </style>
 </head>
 <body><div class="wrap">
-<h1 class="pg">[초안 v7] R3 · 풍선 FREE + 실물 키링</h1>
-<p class="lead">1번(R3) 구성 그대로. FREE는 레퍼런스 A(광택 말랑 3D) 결로 블렌더 렌더, 키링은 받은 파랑 키링 누끼 원본 그대로 올림. 타포린백 = 리뷰 작성 시.</p>
+<h1 class="pg">[초안 v8] R3 · 아래 2번(띠 없이 3칸) + 로고</h1>
+<p class="lead">좌측 상단을 OWM 로고 × 피더린 로고로 교체. 아래는 2번(타포린백 · 키링 · QR 세 칸). 타포린백 = 리뷰 작성 시.</p>
 <div class="a3 R3">
-  <div class="top"><span>PYDERIN × O.W.M MYEONGDONG</span><span>12.23 – 12.31</span></div>
+  <div class="top"><span class="lg"><img class="lo" src="assets/owm-logo-dark.png" alt="O.W.M"><i>×</i><img class="lp" src="assets/logo-navy-noR.png" alt="PYDERIN"></span><span>12.23 – 12.31</span></div>
   <img class="fb" src="assets/free-balloon.png" alt="FREE">
   <div class="bagw"><img class="bagc" src="assets/bag-cutout.png" alt="블루 타포린백"></div>
   <img class="kr2" src="assets/keyring-blue.png" alt="립밤 키링">
-  <div class="info">
+  <div class="info i2">
     <div class="i"><p class="c">피더린 리뷰 작성 시</p><h4>블루 타포린백</h4>
-      <div class="lang"><span>Write a review · Get a blue tarpaulin bag</span><span class="zh">撰写评价 赠蓝色防水布袋</span><span class="ja">レビュー投稿でブルーターポリンバッグ</span></div></div>
+      <div class="lang"><span>Review PYDERIN · Get a blue tarpaulin bag</span><span class="zh">撰写PYDERIN评价 赠蓝色防水布袋</span><span class="ja">PYDERINレビューでターポリンバッグ</span></div></div>
     <div class="i"><p class="c">피더린 5만 원 이상 구매</p><h4>신제품 립밤 키링</h4>
-      <div class="lang"><span>Spend ₩50,000+ · Get a lip balm keyring</span><span class="zh">满5万韩元 赠润唇膏钥匙扣</span><span class="ja">5万ウォン以上でリップバームキーリング</span></div></div>
+      <div class="lang"><span>PYDERIN ₩50,000+ · Get a lip balm keyring</span><span class="zh">购买PYDERIN满5万韩元 赠润唇膏钥匙扣</span><span class="ja">PYDERIN 5万ウォン以上でキーリング</span></div></div>
+    <div class="q2"><img src="assets/pyderin-qr-navy.png" alt="피더린 인스타 QR"><p>@pyderin</p><small>선착순 · 소진 시 종료<br>While supplies last</small></div>
   </div>
-  <div class="bar"><span>선착순 · 소진 시 종료 · @pyderin</span><img class="qri" src="assets/pyderin-qr.png" alt="피더린 인스타그램 QR"></div>
+  <div class="e2"></div>
 </div>
+
 <p style="font-size:12.5px;color:#7a7168;margin-top:6px">두 손가락으로 벌려 확대해서 보세요.</p>
-<div class="box">
-<b class="h">이번에 맞춘 디테일</b>
-· FREE: 풍선 부푸는 방식으로 계산해 접힘·줄무늬 없음, 외곽선 매끈, 크기·위치는 R3 원래 FREE와 같은 폭<br>
-· FREE 색: 조명 반사 감안해 피더린 파랑 쪽으로 진하게 보정<br>
-· 키링: 누끼 원본 그대로(AI 아님), 가방 모서리에 살짝 걸친 배치 + 그림자<br>
-· 3D 렌더는 블렌더 직접, 비용 없음
-</div>
 <div class="box warn">
 <b class="h">⚠ 아직 정해야 할 것</b>
+0. OWM 로고 인쇄용 원본(AI·PDF·고해상도 PNG) — 지금 건 링크트리 프로필(274px)을 다듬은 시안용<br>
 1. 키링 AI 연출컷: 무료로 쓸 수 있는 로컬 생성 도구가 없음 → 힉스필드(유료 크레딧) 써도 되는지. 안 되면 지금처럼 누끼 배치로 마감<br>
-2. QR = 피더린 인스타(@pyderin) 확인됨. 단, 타포린백 조건이 "리뷰 작성"이라 리뷰 쓰는 곳이 인스타가 아니면 QR 안내가 어긋남 → 리뷰는 어디에 쓰는지<br>
 3. 언어 구성: 지금 한국어 크게 + 영·중·일 작게. 이대로 OK?<br>
 4. 가방 끈 "PDRN"이 확대하면 "PORN"처럼 읽힘<br>
 5. 1,000개 지점별/합산 · OWM 로고
 </div>
 <div class="links" style="margin-top:22px;font-size:14px;line-height:2">
-<a href="bottom/"><b>→ 아래 띠·QR 3안 비교</b></a><br>
-<a href="v6/">← v6 (평면 vs 말랑 비교 + FREE 레퍼런스 6안)</a><br>
+<a href="bottom/">← 아래 부분 3안 비교</a><br>
+<a href="v7/">← v7</a><br>
+<a href="v6/">← v6 (평면 vs 말랑, FREE 레퍼런스 6안)</a><br>
 <a href="v3/">← v3 (R1·R2·R3)</a>
 </div>
 </div></body>
